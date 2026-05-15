@@ -1,0 +1,180 @@
+:root[data-theme="dark"] {
+    --navy: #e8edf3;
+    --navy-soft: #d5dde6;
+    --gold: #f4c542;
+    --red: #ff6b6b;
+    --red-dark: #ff4f4f;
+    --green: #42c977;
+    --green-dark: #34aa61;
+    --blue: #5dade2;
+    --blue-dark: #3f90c5;
+    --surface: #111826;
+    --surface-muted: #1a2435;
+    --border: #2b3950;
+    --text: #edf2f7;
+    --muted: #a9b6c7;
+    --shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    --shadow-soft: 0 14px 34px rgba(0, 0, 0, 0.28);
+}
+
+html,
+body {
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+:root[data-theme="dark"] body {
+    background: #0b1220;
+    color: var(--text);
+}
+
+:root[data-theme="dark"] nav {
+    background: rgba(8, 14, 24, 0.94);
+}
+
+:root[data-theme="dark"] .hero,
+:root[data-theme="dark"] .small-hero {
+    position: relative;
+}
+
+:root[data-theme="dark"] .services,
+:root[data-theme="dark"] .quote-page,
+:root[data-theme="dark"] .management-section,
+:root[data-theme="dark"] .contact-page,
+:root[data-theme="dark"] .about-section,
+:root[data-theme="dark"] .blog-container {
+    background: transparent;
+}
+
+:root[data-theme="dark"] .service-card,
+:root[data-theme="dark"] .quote-container,
+:root[data-theme="dark"] .admin-card,
+:root[data-theme="dark"] .form-container,
+:root[data-theme="dark"] .table-card,
+:root[data-theme="dark"] .detail-card,
+:root[data-theme="dark"] .summary-card,
+:root[data-theme="dark"] .metric-card,
+:root[data-theme="dark"] .detail-item,
+:root[data-theme="dark"] .blog-card,
+:root[data-theme="dark"] .sidebar-widget,
+:root[data-theme="dark"] .contact-info,
+:root[data-theme="dark"] .contact-form-container,
+:root[data-theme="dark"] .mission-card,
+:root[data-theme="dark"] .vision-card,
+:root[data-theme="dark"] .vehicle-card {
+    background: var(--surface);
+    border-color: var(--border);
+    color: var(--text);
+}
+
+:root[data-theme="dark"] table th {
+    background: #152033;
+    color: var(--text);
+}
+
+:root[data-theme="dark"] table td,
+:root[data-theme="dark"] tr:hover td,
+:root[data-theme="dark"] .inline-note,
+:root[data-theme="dark"] .service-card p,
+:root[data-theme="dark"] .page-header p,
+:root[data-theme="dark"] .table-toolbar p,
+:root[data-theme="dark"] .blog-content p,
+:root[data-theme="dark"] .contact-info p,
+:root[data-theme="dark"] .contact-form-container p {
+    color: var(--muted);
+}
+
+:root[data-theme="dark"] footer {
+    background: #08101b;
+}
+
+:root[data-theme="dark"] input,
+:root[data-theme="dark"] select,
+:root[data-theme="dark"] textarea {
+    background: #0f1726;
+    border-color: #30415a;
+    color: var(--text);
+}
+
+:root[data-theme="dark"] .login-box {
+    background: rgba(17, 24, 38, 0.96);
+    color: var(--text);
+}
+
+:root[data-theme="dark"] .login-box h2,
+:root[data-theme="dark"] .login-box .subtitle {
+    color: var(--text);
+}
+
+.preference-controls {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 8px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.preference-controls.floating {
+    position: fixed;
+    top: 18px;
+    right: 18px;
+    z-index: 1200;
+    backdrop-filter: blur(10px);
+}
+
+.preference-select,
+.theme-toggle {
+    border: none;
+    border-radius: 999px;
+    padding: 8px 12px;
+    font: inherit;
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+.preference-select {
+    background: #ffffff;
+    color: #1f2937;
+}
+
+.theme-toggle {
+    background: #f1c40f;
+    color: #1f2937;
+    cursor: pointer;
+}
+
+:root[data-theme="dark"] .preference-select,
+:root[data-theme="dark"] .theme-toggle {
+    background: #1a2435;
+    color: var(--text);
+}
+
+nav .preference-controls {
+    margin-left: 8px;
+}
+
+@media (max-width: 1024px) {
+    nav .preference-controls {
+        margin-left: auto;
+        margin-right: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .preference-controls {
+        gap: 6px;
+        padding: 5px 6px;
+    }
+
+    .preference-select,
+    .theme-toggle {
+        padding: 7px 10px;
+        font-size: 0.82rem;
+    }
+
+    .preference-controls.floating {
+        top: 12px;
+        right: 12px;
+    }
+}

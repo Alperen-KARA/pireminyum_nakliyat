@@ -1,0 +1,122 @@
+.blog-container {
+    display: grid;
+    grid-template-columns: minmax(0, 2.4fr) minmax(280px, 0.95fr);
+    gap: 30px;
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 84px 20px;
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.blog-card {
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    background: #ffffff;
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+}
+
+.blog-image img {
+    width: 100%;
+    height: 220px;
+    margin-left: 0;
+    object-fit: cover;
+}
+
+.blog-content {
+    padding: 24px;
+}
+
+.blog-date {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.blog-content h3 {
+    margin-bottom: 14px;
+    color: var(--navy);
+    font-size: 1.3rem;
+    line-height: 1.35;
+}
+
+.blog-content p {
+    margin-bottom: 16px;
+    color: var(--muted);
+    line-height: 1.75;
+}
+
+.read-more {
+    color: var(--red);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.blog-sidebar {
+    display: grid;
+    align-content: start;
+    gap: 24px;
+}
+
+.sidebar-widget {
+    padding: 24px;
+}
+
+.sidebar-widget h3 {
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(255, 77, 77, 0.2);
+    color: var(--navy);
+    font-size: 1.15rem;
+}
+
+.sidebar-widget p {
+    color: var(--muted);
+}
+
+.sidebar-widget ul {
+    list-style: none;
+    display: grid;
+    gap: 10px;
+    padding: 0;
+}
+
+.sidebar-widget ul li {
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eef1f4;
+}
+
+.sidebar-widget ul li:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.sidebar-widget ul li a {
+    text-decoration: none;
+    color: #555;
+    transition: color 0.2s ease;
+}
+
+.sidebar-widget ul li a:hover {
+    color: var(--red);
+}
+
+@media (max-width: 992px) {
+    .blog-container {
+        grid-template-columns: 1fr;
+        padding: 64px 20px;
+    }
+}

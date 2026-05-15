@@ -1,0 +1,6 @@
+AddDefaultCharset UTF-8
+DirectoryIndex index.php index.html
+
+<IfModule mod_mime.c>
+    AddCharset UTF-8 .html .php .css .js .json
+</IfModule>
